@@ -46,6 +46,35 @@ US·UK REF(약 420MB) 등 대부분의 원본 답변은 아직 못 봤다. 아�
 | ③ 범주 + 대조 정의 | `X is a [범주], not [오해되는 범주]` | 계사형 중 정의로 쓰인 유일한 형태. 기존 `is a type of` 보다 넓음 |
 | ✕ 계사형 강화 | 채택 안 함 | 답변의 `is a/the` 는 대부분 추천 문장 |
 
+## 2차 표본 (11-28) — 문제 해결·수리, 소프트웨어 기능
+
+탭 연결 시도 실패(안드로이드 Termux는 Claude Code 실행 파일 미지원) 후, Drive에서 50MB 미만인 lv2 근거 파일을 추가로 읽었다.
+LG 언급 근거 문장 기준.
+
+| 데이터 | lv2 | LG 문장 | lg.com 인용 |
+| :-- | :-- | --: | --: |
+| US RAC (전체, 8MB) | 문제 해결·수리 | 135 | 6 (4%) |
+| CA REF (앞 1MB) | 문제 해결·수리 | 27 | 1 |
+| AU REF (앞 1MB) | 소프트웨어 기능/성능 | 25 | 0 |
+| DE WM (앞 1MB) | 하드웨어 기능/성능 | 35 | 2 |
+
+### 관찰
+
+5. **문제 해결 답변에서 LG 공식 페이지는 거의 인용되지 않는다(4%).** 출처는 manualslib·Consumer Reports·리뷰 매체가 대부분이고,
+   LG 언급은 대부분 "LG는 서비스망이 좋다"류 브랜드 평가다. → 트러블슈팅 #33·#36 기준을 다듬는 것보다 **LG 트러블슈팅 페이지가
+   답변에 인용될 만한 문장을 갖고 있는지**가 먼저인 상태.
+6. **오류코드 정의는 `코드 (의미)` 괄호형으로 재현된다**: "LG: Typically displays codes such as `CH05` (communication error between
+   indoor and outdoor units) or `CH67` (inverter board error)". `GUIDELINE_TS.md` D2(코드명 + 의미)와 같은 내용이지만 문형은 괄호형.
+7. **범주 정의(후보 ③)가 비영어권에서도 lg.com 인용으로 나온다**: "Eine **Dampfwaschmaschine** ist im Grunde eine normale Waschmaschine,
+   die zusätzlich Wasserdampf in die Trommel einleiten kann" (DE, lg.com). `범주 + 차이점` 형태.
+8. **이름 붙은 기술 + 수치 효과**: "LG’s Linear Compressor runs at an ultra-quiet whisper volume (~36–38dB)" (AU) — 후보 ① 과 같은 형태.
+
+### 후보 추가
+
+| 후보 | 내용 |
+| :-- | :-- |
+| ④ 코드 괄호 정의 | `[오류코드] ([의미])` 를 #33 정규식 후보로 — 현재 약어 패턴은 대문자 약어 + 단어 확장만 잡고 `CH05 (communication error…)` 는 못 잡음 |
+
 ## 다음 단계
 
 1. 원본 답변 전체 확보: 커넥터 한도 때문에 사용자 컴퓨터 연결 또는 플러스제로에 10MB 이하 분할 파일 요청.
