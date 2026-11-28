@@ -10,6 +10,7 @@ Hiro(Dotcom Readability Checker)의 내부 변경 이력. 큰 작업 단위로 �
 
 ## 진행 중 · 미결
 
+- **#36 트러블슈팅 "조건별 동작" 신규 타입 검토 — 기각**(11-28): AS/트러블슈팅 콘텐츠에서 "예상 해결 기간/결과" 문장(예: "the new-product smell will naturally fade within 1–2 weeks")을 `GUIDELINE_TS.md`에 없는 신규 패턴(`C4`)으로 제안받았으나, 확인해 보니 이미 2026-10-24 사용자 결정(`GUIDELINE_TS.md` 223~236행 "증상·동작 설명문 = citable y" 중 "조건별 동작" 하위 유형)에 동일 예문으로 포함되어 있었음. 신규 타입 추가·가이드라인 변경 불필요. 다만 실제 문장 판정 모델(`hiro`/v5c)이 이 패턴을 데이터 기준으로 y 로 판정하는지는 미검증 — 필요 시 `dataset_ts_v2.jsonl` 매칭 여부 확인부터 시작.
 - **문장 모델 v5c 배포됨**(11-10, 올라마 `hiro` = v5c, 백업 `hiro-v3d`·`hiro-v2`). 11월 #33·#36 은 v5c 로 재판정해 `data/item_overrides.json` 으로 반영(단위 1). 12월 정기 감사(12-05)가 v5c 첫 실전.
 - **US PDP 기능 소개 SSR**(LG 전달): 기능 소개가 `__NEXT_DATA__` 에만 있고 DOM 에 없음 — JS 미실행 AI 크롤러는 못 읽는다. 감사는 11-12 부터 JSON 에서 읽어 판정(단위 1). US PDP #36 47%로 UK·CA(86~90%)보다 낮은 건 수치 없는 홍보형 문장 탓(실제 상태).
 - **#37 PDP 카테고리 baseline**: 식기세척기·청소기는 표본이 적은 국가가 있음. installation_guide·US microsite·DE experience 는 기존 baseline 값 유지.
