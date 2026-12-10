@@ -102,7 +102,7 @@
 | #23 | FAQPage | mainEntity | `ai_schema_faq` |
 | #24 | CollectionPage | itemList, ListItem | `ai_schema_collection` |
 | #25 | Product 풀세트 | name, description, **sku 또는 mpn/gtin13/gtin**, brand, offers.price, offers.availability (ProductGroup+hasVariant 인정) | `ai_schema_product`, `ai_schema_offer` |
-| #26 | ImageObject | **url 또는 contentUrl**, **name 또는 caption**, description (uploadDate 요구 삭제 — 이미지에 업로드일은 비표준). **Review·Comment 안의 이미지는 제외** | `ai_schema_image` |
+| #26 | ImageObject | **url 또는 contentUrl** + **name, caption, description 중 하나** (2026-12-10 완화 — LG 갤러리 ImageObject 는 contentUrl + description 구조, schema.org 는 name 을 필수로 두지 않음. uploadDate 요구는 이전에 삭제 — 이미지에 업로드일은 비표준). **Review·Comment 안의 이미지는 제외** | `ai_schema_image` |
 | #27 | VideoObject | **url 또는 contentUrl/embedUrl**, name, description, thumbnailUrl. **Review·Comment 안의 영상은 제외** | `ai_schema_video` |
 | #28 | HowTo | HowToSupply / HowToStep | `ai_schema_howto` |
 | #29 | Article | headline, author, publisher, articleBody — `support_troubleshoot` 에도 적용(2026-10-24) | `ai_schema_article` |

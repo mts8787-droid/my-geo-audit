@@ -436,6 +436,16 @@ class TestContentRules(unittest.TestCase):
         raw.append({"@type": "ImageObject", "contentUrl": "https://x/b.jpg", "name": "n", "description": "d"})
         self.assertTrue(_eval("schema_required_fields", params, {"jsonld_raw": raw})["pass"])
 
+    def test_schema_image_contenturl_description_only_pass(self):
+        # LG PDP 갤러리 ImageObject 는 contentUrl + description 만 둔다 → 통과 (2026-12-10 완화)
+        params = {"type": "ImageObject", "fields": "url|contentUrl,name|caption|description",
+                  "exclude_within": "Review,Comment"}
+        raw = [{"@context": "https://schema.org", "@graph": [
+            {"@type": "ImageObject", "contentUrl": "https://x/g1.jpg?w=800", "description": "alt text"}]}]
+        self.assertTrue(_eval("schema_required_fields", params, {"jsonld_raw": raw})["pass"])
+        raw = [{"@type": "ImageObject", "contentUrl": "https://x/g1.jpg"}]
+        self.assertFalse(_eval("schema_required_fields", params, {"jsonld_raw": raw})["pass"])
+
     def test_citable_min_count_by_type(self):
         # 트러블슈팅·PLP 는 짧은 콘텐츠라 3개 (2026-10-26). 다른 타입은 min_count 그대로.
         html = "<p>매출이 30% 증가했다. 2024년 보고서에 따르면 좋다. 무게는 12kg 이다. 그냥 일반 문장.</p>"

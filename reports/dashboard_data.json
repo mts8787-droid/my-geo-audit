@@ -357,23 +357,23 @@
       },
       "hs": {
         "n": 78,
-        "total_avg": 84.56,
+        "total_avg": 87.78,
         "by_content_type2": {
           "Experience Article": {
             "n": 27,
-            "total_avg": 84.63
+            "total_avg": 88.04
           },
           "FAQ": {
             "n": 37,
-            "total_avg": 83.76
+            "total_avg": 87.22
           },
           "LG AI": {
             "n": 1,
-            "total_avg": 90.0
+            "total_avg": 93.0
           },
           "buying guide": {
             "n": 7,
-            "total_avg": 88.29
+            "total_avg": 90.71
           },
           "category page": {
             "n": 1,
@@ -381,7 +381,7 @@
           },
           "fitmax": {
             "n": 1,
-            "total_avg": 93.0
+            "total_avg": 97.0
           },
           "ice solution": {
             "n": 1,
@@ -389,60 +389,60 @@
           },
           "installation guide": {
             "n": 2,
-            "total_avg": 79.0
+            "total_avg": 81.0
           },
           "신뢰성": {
             "n": 1,
-            "total_avg": 87.0
+            "total_avg": 90.0
           }
         },
         "by_product": {
           "Common": {
             "n": 5,
-            "total_avg": 86.0
+            "total_avg": 89.0
           },
           "Cooking": {
             "n": 6,
-            "total_avg": 83.67
+            "total_avg": 87.17
           },
           "DW": {
             "n": 13,
-            "total_avg": 83.62
+            "total_avg": 87.31
           },
           "REF": {
             "n": 25,
-            "total_avg": 84.92
+            "total_avg": 88.12
           },
           "WM": {
             "n": 29,
-            "total_avg": 84.62
+            "total_avg": 87.62
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 7,
-            "total_avg": 88.29
+            "total_avg": 90.71
           },
           "experience": {
             "n": 27,
-            "total_avg": 84.63
+            "total_avg": 88.04
           },
           "installation_guide": {
             "n": 2,
-            "total_avg": 79.0
+            "total_avg": 81.0
           },
           "microsite": {
             "n": 42,
-            "total_avg": 84.17
+            "total_avg": 87.45
           }
         }
       },
       "excluded_count": 435,
-      "total_avg": 83.9,
+      "total_avg": 85.8,
       "max": 100,
       "grade_dist": {
-        "Good": 708,
-        "Need Improvement": 257
+        "Good": 736,
+        "Need Improvement": 229
       },
       "breakdown": {
         "performance": {
@@ -468,9 +468,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 51.82,
+          "points_avg": 64.38,
           "max": 100,
-          "pass_rate": 0.5265,
+          "pass_rate": 0.6608,
           "items_n": 10
         },
         "citable_content": {
@@ -618,7 +618,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.6456,
           "applicable_n": 965
         },
         "ai_schema_video": {
@@ -725,27 +725,27 @@
         }
       },
       "agentic": {
-        "measured_n": 22,
-        "score_avg": 0.7086,
+        "measured_n": 27,
+        "score_avg": 0.697,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.4545,
-            "measured_n": 22
+            "pass_rate": 0.4444,
+            "measured_n": 27
           },
           "cumulative-layout-shift": {
             "pass_rate": 0.0,
-            "measured_n": 22
+            "measured_n": 27
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 22
+            "measured_n": 27
           }
         }
       },
       "psi_coverage": {
-        "measured": 22,
-        "estimated": 943,
-        "rate": 0.0228
+        "measured": 27,
+        "estimated": 938,
+        "rate": 0.028
       },
       "date": "2026-12-05",
       "run_file": "uk_2026-12-05_run_59764ca53d5c.json",
@@ -762,11 +762,11 @@
       },
       "hs": {
         "n": 10,
-        "total_avg": 87.6,
+        "total_avg": 89.8,
         "by_content_type2": {
           "Experience Article": {
             "n": 1,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "LG AI": {
             "n": 1,
@@ -774,60 +774,60 @@
           },
           "buying guide": {
             "n": 3,
-            "total_avg": 90.67
+            "total_avg": 93.0
           },
           "category page": {
             "n": 2,
-            "total_avg": 84.5
+            "total_avg": 86.5
           },
           "installation guide": {
             "n": 2,
-            "total_avg": 84.5
+            "total_avg": 86.5
           },
           "신뢰성": {
             "n": 1,
-            "total_avg": 90.0
+            "total_avg": 93.0
           }
         },
         "by_product": {
           "Common": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.0
           },
           "REF": {
             "n": 2,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "WM": {
             "n": 6,
-            "total_avg": 88.0
+            "total_avg": 89.33
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 3,
-            "total_avg": 90.67
+            "total_avg": 93.0
           },
           "experience": {
             "n": 1,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "installation_guide": {
             "n": 2,
-            "total_avg": 84.5
+            "total_avg": 86.5
           },
           "microsite": {
             "n": 4,
-            "total_avg": 87.25
+            "total_avg": 89.0
           }
         }
       },
       "excluded_count": 257,
-      "total_avg": 85.53,
+      "total_avg": 87.24,
       "max": 100,
       "grade_dist": {
-        "Good": 619,
-        "Need Improvement": 142
+        "Good": 643,
+        "Need Improvement": 118
       },
       "breakdown": {
         "performance": {
@@ -853,9 +853,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 54.27,
+          "points_avg": 65.81,
           "max": 100,
-          "pass_rate": 0.5537,
+          "pass_rate": 0.6685,
           "items_n": 10
         },
         "citable_content": {
@@ -1003,7 +1003,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.5808,
           "applicable_n": 761
         },
         "ai_schema_video": {
@@ -1110,27 +1110,27 @@
         }
       },
       "agentic": {
-        "measured_n": 9,
-        "score_avg": 0.7678,
+        "measured_n": 26,
+        "score_avg": 0.8412,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.7778,
-            "measured_n": 9
+            "pass_rate": 0.7692,
+            "measured_n": 26
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.0,
-            "measured_n": 9
+            "pass_rate": 0.3846,
+            "measured_n": 26
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 9
+            "measured_n": 22
           }
         }
       },
       "psi_coverage": {
-        "measured": 9,
-        "estimated": 752,
-        "rate": 0.0118
+        "measured": 23,
+        "estimated": 738,
+        "rate": 0.0302
       },
       "date": "2026-12-05",
       "run_file": "de_2026-12-05_run_c29fbc3939d7.json",
@@ -1145,15 +1145,15 @@
       },
       "hs": {
         "n": 16,
-        "total_avg": 83.94,
+        "total_avg": 86.94,
         "by_content_type2": {
           "Experience Article": {
             "n": 14,
-            "total_avg": 83.86
+            "total_avg": 87.07
           },
           "LG AI": {
             "n": 1,
-            "total_avg": 90.0
+            "total_avg": 93.0
           },
           "ice solution": {
             "n": 1,
@@ -1163,30 +1163,30 @@
         "by_product": {
           "REF": {
             "n": 6,
-            "total_avg": 83.17
+            "total_avg": 86.33
           },
           "WM": {
             "n": 10,
-            "total_avg": 84.4
+            "total_avg": 87.3
           }
         },
         "by_page_type": {
           "experience": {
             "n": 14,
-            "total_avg": 83.86
+            "total_avg": 87.07
           },
           "microsite": {
             "n": 2,
-            "total_avg": 84.5
+            "total_avg": 86.0
           }
         }
       },
       "excluded_count": 231,
-      "total_avg": 86.55,
+      "total_avg": 88.15,
       "max": 100,
       "grade_dist": {
-        "Good": 537,
-        "Need Improvement": 116,
+        "Good": 552,
+        "Need Improvement": 101,
         "Poor": 1
       },
       "breakdown": {
@@ -1213,9 +1213,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 60.94,
+          "points_avg": 71.41,
           "max": 100,
-          "pass_rate": 0.6411,
+          "pass_rate": 0.7421,
           "items_n": 10
         },
         "citable_content": {
@@ -1363,7 +1363,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.5459,
           "applicable_n": 654
         },
         "ai_schema_video": {
@@ -1464,27 +1464,27 @@
         }
       },
       "agentic": {
-        "measured_n": 20,
-        "score_avg": 0.605,
+        "measured_n": 23,
+        "score_avg": 0.5713,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.35,
-            "measured_n": 20
+            "pass_rate": 0.3043,
+            "measured_n": 23
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.15,
-            "measured_n": 20
+            "pass_rate": 0.1304,
+            "measured_n": 23
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 20
+            "measured_n": 23
           }
         }
       },
       "psi_coverage": {
-        "measured": 20,
-        "estimated": 634,
-        "rate": 0.0306
+        "measured": 23,
+        "estimated": 631,
+        "rate": 0.0352
       },
       "date": "2026-12-05",
       "run_file": "es_2026-12-05_run_28e263ead3c3.json",
@@ -1500,68 +1500,68 @@
       },
       "hs": {
         "n": 20,
-        "total_avg": 83.4,
+        "total_avg": 87.05,
         "by_content_type2": {
           "Experience Article": {
             "n": 15,
-            "total_avg": 85.67
+            "total_avg": 89.2
           },
           "category page": {
             "n": 4,
-            "total_avg": 74.25
+            "total_avg": 78.25
           },
           "신뢰성": {
             "n": 1,
-            "total_avg": 86.0
+            "total_avg": 90.0
           }
         },
         "by_product": {
           "Common": {
             "n": 2,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "Cooking": {
             "n": 3,
-            "total_avg": 84.33
+            "total_avg": 87.67
           },
           "DW": {
             "n": 4,
-            "total_avg": 85.25
+            "total_avg": 89.0
           },
           "MWO": {
             "n": 2,
-            "total_avg": 85.0
+            "total_avg": 88.0
           },
           "REF": {
             "n": 3,
-            "total_avg": 77.33
+            "total_avg": 81.33
           },
           "VCC": {
             "n": 1,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "WM": {
             "n": 5,
-            "total_avg": 82.8
+            "total_avg": 86.4
           }
         },
         "by_page_type": {
           "experience": {
             "n": 15,
-            "total_avg": 85.67
+            "total_avg": 89.2
           },
           "microsite": {
             "n": 5,
-            "total_avg": 76.6
+            "total_avg": 80.6
           }
         }
       },
       "excluded_count": 157,
-      "total_avg": 85.47,
+      "total_avg": 87.51,
       "max": 100,
       "grade_dist": {
-        "Good": 607,
-        "Need Improvement": 163
+        "Good": 622,
+        "Need Improvement": 148
       },
       "breakdown": {
         "performance": {
@@ -1587,9 +1587,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 60.14,
+          "points_avg": 73.32,
           "max": 100,
-          "pass_rate": 0.6361,
+          "pass_rate": 0.7689,
           "items_n": 10
         },
         "citable_content": {
@@ -1737,7 +1737,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.6974,
           "applicable_n": 770
         },
         "ai_schema_video": {
@@ -1844,27 +1844,27 @@
         }
       },
       "agentic": {
-        "measured_n": 46,
-        "score_avg": 0.6554,
+        "measured_n": 51,
+        "score_avg": 0.6892,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.3913,
-            "measured_n": 46
+            "pass_rate": 0.451,
+            "measured_n": 51
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.0,
-            "measured_n": 46
+            "pass_rate": 0.098,
+            "measured_n": 51
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 46
+            "measured_n": 50
           }
         }
       },
       "psi_coverage": {
-        "measured": 46,
-        "estimated": 724,
-        "rate": 0.0597
+        "measured": 51,
+        "estimated": 719,
+        "rate": 0.0662
       },
       "date": "2026-12-05",
       "run_file": "ca_2026-12-05_run_b2e8a5e792d3.json",
@@ -1880,31 +1880,31 @@
       },
       "hs": {
         "n": 99,
-        "total_avg": 84.95,
+        "total_avg": 88.11,
         "by_content_type2": {
           "Award Banner": {
             "n": 36,
-            "total_avg": 85.92
+            "total_avg": 88.78
           },
           "Experience Article": {
             "n": 6,
-            "total_avg": 84.67
+            "total_avg": 88.0
           },
           "FAQ": {
             "n": 45,
-            "total_avg": 83.71
+            "total_avg": 87.27
           },
           "LG AI": {
             "n": 1,
-            "total_avg": 90.0
+            "total_avg": 93.0
           },
           "buying guide": {
             "n": 6,
-            "total_avg": 87.67
+            "total_avg": 90.67
           },
           "category page": {
             "n": 1,
-            "total_avg": 83.0
+            "total_avg": 86.0
           },
           "ice solution": {
             "n": 1,
@@ -1912,79 +1912,79 @@
           },
           "installation guide": {
             "n": 2,
-            "total_avg": 83.0
+            "total_avg": 84.5
           },
           "뱃지적용 Gallery": {
             "n": 1,
-            "total_avg": 94.0
+            "total_avg": 97.0
           }
         },
         "by_product": {
           "Common": {
             "n": 3,
-            "total_avg": 81.67
+            "total_avg": 83.67
           },
           "Cooking": {
             "n": 5,
-            "total_avg": 83.2
+            "total_avg": 86.6
           },
           "DW": {
             "n": 10,
-            "total_avg": 83.8
+            "total_avg": 87.6
           },
           "Dryer": {
             "n": 9,
-            "total_avg": 88.78
+            "total_avg": 91.67
           },
           "REF": {
             "n": 15,
-            "total_avg": 83.27
+            "total_avg": 86.8
           },
           "VCC": {
             "n": 29,
-            "total_avg": 84.69
+            "total_avg": 87.76
           },
           "WM": {
             "n": 28,
-            "total_avg": 85.96
+            "total_avg": 88.96
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 6,
-            "total_avg": 87.67
+            "total_avg": 90.67
           },
           "experience": {
             "n": 6,
-            "total_avg": 84.67
+            "total_avg": 88.0
           },
           "installation_guide": {
             "n": 2,
-            "total_avg": 83.0
+            "total_avg": 84.5
           },
           "microsite": {
             "n": 48,
-            "total_avg": 83.81
+            "total_avg": 87.27
           },
           "pdp": {
             "n": 37,
-            "total_avg": 86.14
+            "total_avg": 89.0
           }
         }
       },
       "excluded_count": 160,
-      "total_avg": 83.8,
+      "total_avg": 85.64,
       "max": 100,
       "grade_dist": {
-        "Good": 683,
-        "Need Improvement": 191
+        "Good": 713,
+        "Need Improvement": 161
       },
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 99.98,
+          "points_avg": 99.9,
           "max": 100,
-          "pass_rate": 0.9998,
+          "pass_rate": 0.999,
           "items_n": 6
         },
         "accessibility": {
@@ -2003,9 +2003,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 51.94,
+          "points_avg": 63.98,
           "max": 100,
-          "pass_rate": 0.5352,
+          "pass_rate": 0.6607,
           "items_n": 10
         },
         "citable_content": {
@@ -2027,7 +2027,7 @@
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 0.9989,
+          "pass_rate": 0.9943,
           "applicable_n": 874
         },
         "perf_compression": {
@@ -2153,7 +2153,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.6247,
           "applicable_n": 874
         },
         "ai_schema_rating_or_review": {
@@ -2260,27 +2260,27 @@
         }
       },
       "agentic": {
-        "measured_n": 41,
-        "score_avg": 0.6766,
+        "measured_n": 422,
+        "score_avg": 0.6461,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.439,
-            "measured_n": 41
+            "pass_rate": 0.3673,
+            "measured_n": 422
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.0,
-            "measured_n": 41
+            "pass_rate": 0.128,
+            "measured_n": 422
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 41
+            "measured_n": 400
           }
         }
       },
       "psi_coverage": {
-        "measured": 41,
-        "estimated": 833,
-        "rate": 0.0469
+        "measured": 418,
+        "estimated": 456,
+        "rate": 0.4783
       },
       "date": "2026-12-05",
       "run_file": "au_2026-12-05_run_22aa70750761.json",
@@ -2295,23 +2295,23 @@
       },
       "hs": {
         "n": 15,
-        "total_avg": 88.0,
+        "total_avg": 90.93,
         "by_content_type2": {
           "Experience Article": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.5
           },
           "LG AI": {
             "n": 3,
-            "total_avg": 87.33
+            "total_avg": 91.0
           },
           "buying guide": {
             "n": 7,
-            "total_avg": 89.43
+            "total_avg": 92.14
           },
           "category page": {
             "n": 1,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "installation guide": {
             "n": 1,
@@ -2319,35 +2319,35 @@
           },
           "신뢰성": {
             "n": 1,
-            "total_avg": 87.0
+            "total_avg": 90.0
           }
         },
         "by_product": {
           "Common": {
             "n": 3,
-            "total_avg": 84.0
+            "total_avg": 87.33
           },
           "Cooking": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.5
           },
           "REF": {
             "n": 5,
-            "total_avg": 88.6
+            "total_avg": 91.8
           },
           "WM": {
             "n": 5,
-            "total_avg": 89.8
+            "total_avg": 92.0
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 7,
-            "total_avg": 89.43
+            "total_avg": 92.14
           },
           "experience": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.5
           },
           "installation_guide": {
             "n": 1,
@@ -2355,24 +2355,24 @@
           },
           "microsite": {
             "n": 5,
-            "total_avg": 87.0
+            "total_avg": 90.6
           }
         }
       },
       "excluded_count": 204,
-      "total_avg": 85.42,
+      "total_avg": 87.14,
       "max": 100,
       "grade_dist": {
-        "Need Improvement": 188,
-        "Good": 679,
+        "Need Improvement": 147,
+        "Good": 720,
         "Poor": 1
       },
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 99.92,
+          "points_avg": 99.78,
           "max": 100,
-          "pass_rate": 0.9992,
+          "pass_rate": 0.9979,
           "items_n": 6
         },
         "accessibility": {
@@ -2391,9 +2391,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 54.45,
+          "points_avg": 66.3,
           "max": 100,
-          "pass_rate": 0.5658,
+          "pass_rate": 0.6858,
           "items_n": 10
         },
         "citable_content": {
@@ -2415,7 +2415,7 @@
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 0.9965,
+          "pass_rate": 0.9885,
           "applicable_n": 868
         },
         "perf_compression": {
@@ -2541,7 +2541,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.5726,
           "applicable_n": 868
         },
         "ai_schema_rating_or_review": {
@@ -2648,27 +2648,27 @@
         }
       },
       "agentic": {
-        "measured_n": 41,
-        "score_avg": 0.562,
+        "measured_n": 154,
+        "score_avg": 0.5949,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.3902,
-            "measured_n": 41
+            "pass_rate": 0.4545,
+            "measured_n": 154
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.0244,
-            "measured_n": 41
+            "pass_rate": 0.0584,
+            "measured_n": 154
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 41
+            "measured_n": 152
           }
         }
       },
       "psi_coverage": {
-        "measured": 41,
-        "estimated": 827,
-        "rate": 0.0472
+        "measured": 154,
+        "estimated": 714,
+        "rate": 0.1774
       },
       "date": "2026-12-05",
       "run_file": "br_2026-12-05_run_e881aa555f45.json",
@@ -2686,84 +2686,84 @@
       },
       "hs": {
         "n": 33,
-        "total_avg": 85.85,
+        "total_avg": 88.94,
         "by_content_type2": {
           "Experience Article": {
             "n": 17,
-            "total_avg": 85.53
+            "total_avg": 88.82
           },
           "LG AI": {
             "n": 3,
-            "total_avg": 86.33
+            "total_avg": 89.67
           },
           "buying guide": {
             "n": 7,
-            "total_avg": 88.86
+            "total_avg": 91.71
           },
           "category page": {
             "n": 2,
-            "total_avg": 79.5
+            "total_avg": 82.5
           },
           "ice solution": {
             "n": 1,
-            "total_avg": 83.0
+            "total_avg": 86.0
           },
           "installation guide": {
             "n": 2,
-            "total_avg": 84.5
+            "total_avg": 86.5
           },
           "신뢰성": {
             "n": 1,
-            "total_avg": 87.0
+            "total_avg": 90.0
           }
         },
         "by_product": {
           "Common": {
             "n": 3,
-            "total_avg": 84.0
+            "total_avg": 87.33
           },
           "Cooking": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.5
           },
           "DW": {
             "n": 1,
-            "total_avg": 86.0
+            "total_avg": 90.0
           },
           "REF": {
             "n": 14,
-            "total_avg": 87.07
+            "total_avg": 90.36
           },
           "WM": {
             "n": 13,
-            "total_avg": 84.62
+            "total_avg": 87.31
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 7,
-            "total_avg": 88.86
+            "total_avg": 91.71
           },
           "experience": {
             "n": 17,
-            "total_avg": 85.53
+            "total_avg": 88.82
           },
           "installation_guide": {
             "n": 2,
-            "total_avg": 84.5
+            "total_avg": 86.5
           },
           "microsite": {
             "n": 7,
-            "total_avg": 84.0
+            "total_avg": 87.14
           }
         }
       },
       "excluded_count": 233,
-      "total_avg": 85.8,
+      "total_avg": 87.55,
       "max": 100,
       "grade_dist": {
-        "Good": 630,
-        "Need Improvement": 162
+        "Good": 659,
+        "Need Improvement": 133
       },
       "breakdown": {
         "performance": {
@@ -2789,9 +2789,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 56.68,
+          "points_avg": 67.6,
           "max": 100,
-          "pass_rate": 0.5836,
+          "pass_rate": 0.7012,
           "items_n": 10
         },
         "citable_content": {
@@ -2939,7 +2939,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.6035,
           "applicable_n": 792
         },
         "ai_schema_video": {
@@ -3081,64 +3081,64 @@
       },
       "hs": {
         "n": 82,
-        "total_avg": 86.99,
+        "total_avg": 90.49,
         "by_content_type2": {
           "Experience Article": {
             "n": 47,
-            "total_avg": 89.11
+            "total_avg": 92.66
           },
           "FAQ": {
             "n": 32,
-            "total_avg": 83.94
+            "total_avg": 87.38
           },
           "LG AI": {
             "n": 3,
-            "total_avg": 86.33
+            "total_avg": 89.67
           }
         },
         "by_product": {
           "Common": {
             "n": 3,
-            "total_avg": 83.33
+            "total_avg": 86.0
           },
           "Cooking": {
             "n": 8,
-            "total_avg": 87.38
+            "total_avg": 90.88
           },
           "DW": {
             "n": 11,
-            "total_avg": 85.73
+            "total_avg": 89.36
           },
           "MWO": {
             "n": 2,
-            "total_avg": 91.0
+            "total_avg": 94.5
           },
           "REF": {
             "n": 25,
-            "total_avg": 86.84
+            "total_avg": 90.36
           },
           "WM": {
             "n": 33,
-            "total_avg": 87.52
+            "total_avg": 91.03
           }
         },
         "by_page_type": {
           "experience": {
             "n": 47,
-            "total_avg": 89.11
+            "total_avg": 92.66
           },
           "microsite": {
             "n": 35,
-            "total_avg": 84.14
+            "total_avg": 87.57
           }
         }
       },
       "excluded_count": 223,
-      "total_avg": 85.15,
+      "total_avg": 87.3,
       "max": 100,
       "grade_dist": {
-        "Good": 725,
-        "Need Improvement": 156,
+        "Good": 755,
+        "Need Improvement": 126,
         "Poor": 1
       },
       "breakdown": {
@@ -3165,9 +3165,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 53.75,
+          "points_avg": 69.34,
           "max": 100,
-          "pass_rate": 0.549,
+          "pass_rate": 0.6982,
           "items_n": 10
         },
         "citable_content": {
@@ -3315,7 +3315,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.6961,
           "applicable_n": 882
         },
         "ai_schema_video": {
@@ -3457,23 +3457,23 @@
       },
       "hs": {
         "n": 34,
-        "total_avg": 86.32,
+        "total_avg": 89.71,
         "by_content_type2": {
           "Experience Article": {
             "n": 18,
-            "total_avg": 85.83
+            "total_avg": 89.44
           },
           "LG AI": {
             "n": 3,
-            "total_avg": 88.33
+            "total_avg": 92.0
           },
           "buying guide": {
             "n": 7,
-            "total_avg": 88.14
+            "total_avg": 91.29
           },
           "category page": {
             "n": 2,
-            "total_avg": 81.0
+            "total_avg": 84.5
           },
           "ice solution": {
             "n": 1,
@@ -3481,60 +3481,60 @@
           },
           "installation guide": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.5
           },
           "신뢰성": {
             "n": 1,
-            "total_avg": 87.0
+            "total_avg": 90.0
           }
         },
         "by_product": {
           "Common": {
             "n": 5,
-            "total_avg": 84.6
+            "total_avg": 88.4
           },
           "Cooking": {
             "n": 2,
-            "total_avg": 81.0
+            "total_avg": 84.5
           },
           "DW": {
             "n": 1,
-            "total_avg": 83.0
+            "total_avg": 86.0
           },
           "REF": {
             "n": 11,
-            "total_avg": 86.91
+            "total_avg": 90.09
           },
           "WM": {
             "n": 15,
-            "total_avg": 87.4
+            "total_avg": 90.8
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 7,
-            "total_avg": 88.14
+            "total_avg": 91.29
           },
           "experience": {
             "n": 18,
-            "total_avg": 85.83
+            "total_avg": 89.44
           },
           "installation_guide": {
             "n": 2,
-            "total_avg": 88.0
+            "total_avg": 91.5
           },
           "microsite": {
             "n": 7,
-            "total_avg": 85.29
+            "total_avg": 88.29
           }
         }
       },
       "excluded_count": 82,
-      "total_avg": 86.08,
+      "total_avg": 88.14,
       "max": 100,
       "grade_dist": {
-        "Good": 629,
-        "Need Improvement": 124
+        "Good": 650,
+        "Need Improvement": 103
       },
       "breakdown": {
         "performance": {
@@ -3560,9 +3560,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 56.25,
+          "points_avg": 69.65,
           "max": 100,
-          "pass_rate": 0.5821,
+          "pass_rate": 0.7091,
           "items_n": 10
         },
         "citable_content": {
@@ -3710,7 +3710,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.6906,
           "applicable_n": 753
         },
         "ai_schema_video": {
@@ -4765,31 +4765,31 @@
       },
       "hs": {
         "n": 365,
-        "total_avg": 85.56,
+        "total_avg": 88.3,
         "by_content_type2": {
           "Award Banner": {
             "n": 32,
-            "total_avg": 82.91
+            "total_avg": 84.88
           },
           "Experience Article": {
             "n": 100,
-            "total_avg": 85.16
+            "total_avg": 88.09
           },
           "FAQ": {
             "n": 35,
-            "total_avg": 84.17
+            "total_avg": 87.63
           },
           "LG AI": {
             "n": 39,
-            "total_avg": 86.51
+            "total_avg": 90.05
           },
           "buying guide": {
             "n": 100,
-            "total_avg": 88.13
+            "total_avg": 90.83
           },
           "category page": {
             "n": 13,
-            "total_avg": 80.92
+            "total_avg": 82.85
           },
           "ice solution": {
             "n": 6,
@@ -4797,80 +4797,80 @@
           },
           "installation guide": {
             "n": 31,
-            "total_avg": 84.74
+            "total_avg": 86.84
           },
           "뱃지적용 Gallery": {
             "n": 2,
-            "total_avg": 85.0
+            "total_avg": 88.0
           },
           "신뢰성": {
             "n": 7,
-            "total_avg": 83.0
+            "total_avg": 85.43
           }
         },
         "by_product": {
           "Common": {
             "n": 38,
-            "total_avg": 81.84
+            "total_avg": 85.24
           },
           "Cooking": {
             "n": 7,
-            "total_avg": 81.86
+            "total_avg": 83.86
           },
           "DW": {
             "n": 25,
-            "total_avg": 84.32
+            "total_avg": 86.96
           },
           "Dryer": {
             "n": 8,
-            "total_avg": 85.5
+            "total_avg": 87.75
           },
           "MWO": {
             "n": 1,
-            "total_avg": 83.0
+            "total_avg": 86.0
           },
           "REF": {
             "n": 133,
-            "total_avg": 85.85
+            "total_avg": 88.67
           },
           "VCC": {
             "n": 12,
-            "total_avg": 85.0
+            "total_avg": 87.92
           },
           "WM": {
             "n": 141,
-            "total_avg": 86.77
+            "total_avg": 89.3
           }
         },
         "by_page_type": {
           "buying_guide": {
             "n": 100,
-            "total_avg": 88.13
+            "total_avg": 90.83
           },
           "experience": {
             "n": 100,
-            "total_avg": 85.16
+            "total_avg": 88.09
           },
           "installation_guide": {
             "n": 31,
-            "total_avg": 84.74
+            "total_avg": 86.84
           },
           "microsite": {
             "n": 100,
-            "total_avg": 84.51
+            "total_avg": 87.52
           },
           "pdp": {
             "n": 34,
-            "total_avg": 83.03
+            "total_avg": 85.06
           }
         }
       },
       "excluded_count": 230,
-      "total_avg": 85.56,
+      "total_avg": 88.3,
       "max": 100,
       "grade_dist": {
-        "Good": 315,
-        "Need Improvement": 50
+        "Good": 340,
+        "Need Improvement": 25
       },
       "breakdown": {
         "performance": {
@@ -4896,9 +4896,9 @@
         },
         "schema_markup": {
           "label": "스키마마크업",
-          "points_avg": 51.19,
+          "points_avg": 75.51,
           "max": 100,
-          "pass_rate": 0.5247,
+          "pass_rate": 0.7485,
           "items_n": 10
         },
         "citable_content": {
@@ -5046,7 +5046,7 @@
         "ai_schema_image": {
           "label": "#26 Schema: ImageObject",
           "category": "schema_markup",
-          "pass_rate": 0.0,
+          "pass_rate": 0.7945,
           "applicable_n": 365
         },
         "ai_schema_video": {
@@ -5207,7 +5207,7 @@
       "home": 4,
       "promotion": 177
     },
-    "total_avg_weighted": 83.44,
+    "total_avg_weighted": 84.85,
     "missing": []
   }
 }
