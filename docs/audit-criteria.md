@@ -11,10 +11,10 @@
 | :-- | :-: | :-- | :-- |
 | 사이트 성능 | 6 | 서버가 페이지를 얼마나 빠르고 안전하게 전달하는가 — 전송 계층 | `performance` |
 | 웹접근성 | 4 | 사람과 기계가 문서 구조를 읽어낼 수 있는가 | `accessibility` |
-| Basic SEO | 8 | 검색엔진이 페이지를 수집하고 표시할 수 있는가 | `seo` |
+| Basic SEO | 9 | 검색엔진이 페이지를 수집하고 표시할 수 있는가 | `seo` |
 | 스키마마크업 | 10 | AI가 읽을 수 있는 구조화 데이터가 있는가 | `schema_markup` |
 | 고인용 콘텐츠 | 5 | AI가 인용할 만한 서술이 본문에 있는가 | `citable_content` |
-| AI Crawlability | 8 | AI 크롤러가 원문을 실제로 가져갈 수 있는가 | `ai_crawlability` |
+| AI Crawlability | 7 | AI 크롤러가 원문을 실제로 가져갈 수 있는가 | `ai_crawlability` |
 
 > 총점은 카테고리 가중치 없이 `통과항목 / 전체항목 × 100`.
 
@@ -65,10 +65,10 @@
 
 | # | 항목 | PASS | 측정방법 | check id |
 | :-: | :-- | :-- | :-- | :-- |
-| #9 | Image Alt | 누락 0개 | img[alt] 체크 | `a11y_image_alt` |
+| #9 | Image Alt | 누락 0개 | img[alt] 체크. US GNB LG SIGNATURE 로고 이미지(`webimage-lg-signature-nav`)는 제외(2026-12-16 사용자 결정) | `a11y_image_alt` |
 | #10 | Semantic HTML | 헤딩+랜드마크 합계 8개 이상 | main(role=main 인정)·nav·header·footer·article·section·aside + h1~h6 합산. `<main>` 필수 아님 (2026-09-19 완화, 유무는 value에 보존) | `a11y_semantic` |
 | #11 | Heading Hierarchy | 본문 헤딩 역순 0건 | 첫 헤딩보다 상위 레벨이 뒤에 오는 역순만 실패. GNB·푸터·스티키 바 헤딩 제외, 레벨 점프(h1→h3)는 허용 (2026-09-17 완화) | `a11y_heading_hier` |
-| #12 | ARIA Labels | 누락 < 10% | button, input, a 접근성 텍스트 | `a11y_aria_labels` |
+| #12 | ARIA Labels | 누락 < 10% | button, input, a 접근성 텍스트. **GNB(`<header>`) 안 요소는 분자·분모 모두 제외**(`exclude_gnb`, 전 국가, 2026-12-16 사용자 결정) | `a11y_aria_labels` |
 
 ---
 
@@ -83,8 +83,11 @@
 | #17 | Robots | Indexing 허용 | `seo_robots`, `seo_robots_hdr` |
 | #18 | Open Graph | og:title + og:image | `seo_open_graph` |
 | #19 | Sitemap | 1개월 내 최신화된 Sitemap XML 존재 | `seo_sitemap` |
+| #40 | Image File Name | 브랜드·제품 키워드 포함 이미지 ≥ 30% — logo·icon·sprite 등 장식 파일 제외. **본문 이미지만**(GNB·LNB·헤더·푸터·모달 안 이미지 제외, `content_only`) — 메뉴 배너가 전 페이지 공통으로 판정을 차지했다(2026-11-05). 본문 이미지가 없으면 N/A | `ai_image_filename` |
 
 > #17은 meta robots(`seo_robots`)와 X-Robots-Tag 헤더(`seo_robots_hdr`) 2개로 채점.
+>
+> **#40은 2026-12-15에 AI Crawlability에서 Basic SEO로 옮겼다** (하류 체크리스트·집계와 맞춤, check id `ai_image_filename` 은 과거 run 호환을 위해 그대로). 총점은 그대로, 영역 점수만 바뀐다.
 >
 > **#15는 2026-09-17에 경로 일치(self-referencing)에서 host 일치로 완화**했다 (사용자 결정).
 > 같은 제품군 여러 페이지가 대표 1개를 정본으로 선언하는 형태(9/16 실측 434건)는 의도된
@@ -167,7 +170,6 @@
 | #37 | (JS) HTML Text Ratio | 밀도 ≥ 60% | JS 렌더링 후 텍스트 대비 HTML Text 비중. **Shadow DOM SSR(`<template shadowrootmode>`)은 분자에서 제외** — 비JS 파서 다수(BS·DOMParser·trafilatura)가 본문으로 안 치며(CNX 실측, html5lib만 인식) ChatGPT·Claude류 해석은 비공개라 보수 기준 유지 (2026-10-05 결정). 경량 감사에서는 국가×페이지타입 baseline(`data/csr_baseline.json`)을 넣는다 — 트러블슈팅 baseline 은 2026-10-24 기사 페이지 15건(허브 제외)으로, 나머지 타입은 2026-11 정기 감사 표본 타입당 10건으로 재측정. 대시보드는 저장값이 아니라 현재 baseline 으로 다시 판정한다(그 국가 자체 baseline 이 있을 때만) | `ai_ssr_ratio` |
 | #38 | (JS) HTML Resource | PDP 썸네일 1-3번째 이미지가 HTML에 존재 | PDP HTML 파싱 후 SSR 확인 | `ai_pdp_thumbnails` |
 | #39 | (JS) 핵심 element | PDP 핵심 element가 HTML로 존재 | PDP HTML 파싱 후 SSR 확인 | `ai_core_element` |
-| #40 | Image File Name | 브랜드·제품 키워드 포함 이미지 ≥ 30% | 파일명 키워드 검증 — logo·icon·sprite 등 장식 파일 제외. **본문 이미지만**(GNB·LNB·헤더·푸터·모달 안 이미지 제외, `content_only`) — 메뉴 배너가 전 페이지 공통으로 판정을 차지했다(2026-11-05). 본문 이미지가 없으면 N/A | `ai_image_filename` |
 | #41 | Status Code (200) | 200 반환 | Status Code | `ai_status_200` |
 | #42 | Status Code (Soft 404) | 200 응답 본문에 404 안내 문구 없음 | 문구 판정 (2026-09-17 전환 — LG 404 본문이 2,400~3,200자라 길이로는 판별 불가). 본문 200자 미만은 보조 신호. 독일어 'nicht gefunden werden' 은 'Seite' 와 함께일 때만(2026-10-26 — 트러블슈팅 본문 '채널을 찾지 못할 수 있음' 오탐) | `ai_soft_404` |
 | #43 | llms.txt | 존재 | 각 국가별 llms.txt 검증 | `ai_llms_txt` |

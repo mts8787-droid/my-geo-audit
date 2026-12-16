@@ -167,7 +167,7 @@
           "params": {
             "selector": "img",
             "attr": "alt",
-            "ignore_src_contains": "adnxs.com,ads.linkedin.com,doubleclick,googletagmanager,google-analytics,facebook.com/tr,/pixel,/collect,scorecardresearch,demdex,everesttech,bat.bing"
+            "ignore_src_contains": "adnxs.com,ads.linkedin.com,doubleclick,googletagmanager,google-analytics,facebook.com/tr,/pixel,/collect,scorecardresearch,demdex,everesttech,bat.bing,webimage-lg-signature-nav"
           }
         }
       },
@@ -205,7 +205,8 @@
         "rule": {
           "type": "aria_missing_ratio_max",
           "params": {
-            "max_ratio": 0.1
+            "max_ratio": 0.1,
+            "exclude_gnb": "yes"
           }
         }
       }
@@ -341,6 +342,22 @@
           "params": {
             "path": "/sitemap.xml",
             "max_days": 30
+          }
+        }
+      },
+      {
+        "id": "ai_image_filename",
+        "name": "#40 Image File Name 브랜드 포함",
+        "spec_id": "#40",
+        "points": 1,
+        "enabled": true,
+        "rule": {
+          "type": "image_filename_keyword",
+          "params": {
+            "keywords": "lg,oled,qned,nanocell,uhd,4k,8k,tv,soundbar,speaker,xboom,monitor,ultragear,ultrawide,ultrafine,gram,thinq,refrigerator,fridge,washer,dryer,dishwasher,microwave,oven,cooktop,range,aircon,ac,purifier,styler,cordzero,vacuum,projector,cinebeam,tone,earbud,laptop,objet,standbyme,heatpump",
+            "min_ratio": 0.3,
+            "exclude_filename": "logo,icon,ico-,sprite,placeholder,blank,spacer,dummy",
+            "content_only": "yes"
           }
         }
       }
@@ -935,22 +952,6 @@
           }
         },
         "note": "US/React PDP: DOM 위젯은 CSR이지만 데이터는 SSR(JSON-LD/__NEXT_DATA__)로 존재. DOM OR JSON-LD OR raw embedded 중 하나라도 있으면 해당 영역 SSR 인정. 5개 영역 중 3개 이상 PASS."
-      },
-      {
-        "id": "ai_image_filename",
-        "name": "#40 Image File Name 브랜드 포함",
-        "spec_id": "#40",
-        "points": 1,
-        "enabled": true,
-        "rule": {
-          "type": "image_filename_keyword",
-          "params": {
-            "keywords": "lg,oled,qned,nanocell,uhd,4k,8k,tv,soundbar,speaker,xboom,monitor,ultragear,ultrawide,ultrafine,gram,thinq,refrigerator,fridge,washer,dryer,dishwasher,microwave,oven,cooktop,range,aircon,ac,purifier,styler,cordzero,vacuum,projector,cinebeam,tone,earbud,laptop,objet,standbyme,heatpump",
-            "min_ratio": 0.3,
-            "exclude_filename": "logo,icon,ico-,sprite,placeholder,blank,spacer,dummy",
-            "content_only": "yes"
-          }
-        }
       },
       {
         "id": "ai_status_200",

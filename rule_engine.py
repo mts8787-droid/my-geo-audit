@@ -244,6 +244,7 @@ RULE_TYPES = {
         "description": "인터랙티브 요소(button/input/a) 중 접근성 텍스트(aria-label/aria-labelledby/title/text) 누락 비율 임계 이하",
         "params": {
             "max_ratio": {"label": "최대 누락 비율 (0.0~1.0)", "type": "number", "placeholder": "0.1"},
+            "exclude_gnb": {"label": "GNB(<header>) 안 요소 제외", "type": "select", "options": ["yes", "no"]},
         },
     },
 
@@ -1195,6 +1196,8 @@ def _eval_aria_missing_ratio_max(params: dict, ctx: dict) -> dict:
     if not soup:
         return {"pass": False, "value": None, "hint": "HTML 파싱 실패"}
     max_ratio = float(params.get("max_ratio", 0.1))
+    # GNB(<header> 안) 요소는 분자·분모 모두 제외 (2026-12-16 사용자 결정)
+    exclude_gnb = str(params.get("exclude_gnb", "no")).lower() in ("yes", "true", "1")
 
     # hidden input, href 없는 anchor는 인터랙티브 요소가 아님 (#10)
     interactive = []
@@ -1202,6 +1205,8 @@ def _eval_aria_missing_ratio_max(params: dict, ctx: dict) -> dict:
         if el.name == "input" and (el.get("type") or "").lower() == "hidden":
             continue
         if el.name == "a" and not el.get("href"):
+            continue
+        if exclude_gnb and el.find_parent("header"):
             continue
         interactive.append(el)
     if not interactive:

@@ -11,33 +11,33 @@
       },
       "hs": {
         "n": 1,
-        "total_avg": 76.0,
+        "total_avg": 83.0,
         "by_content_type2": {
           "Experience Article": {
             "n": 1,
-            "total_avg": 76.0
+            "total_avg": 83.0
           }
         },
         "by_product": {
           "Common": {
             "n": 1,
-            "total_avg": 76.0
+            "total_avg": 83.0
           }
         },
         "by_page_type": {
           "experience": {
             "n": 1,
-            "total_avg": 76.0
+            "total_avg": 83.0
           }
         }
       },
       "excluded_count": 339,
-      "total_avg": 73.22,
+      "total_avg": 77.74,
       "max": 100,
       "grade_dist": {
-        "Need Improvement": 759,
-        "Good": 72,
-        "Poor": 4
+        "Need Improvement": 608,
+        "Good": 226,
+        "Poor": 1
       },
       "breakdown": {
         "performance": {
@@ -49,17 +49,17 @@
         },
         "accessibility": {
           "label": "웹접근성",
-          "points_avg": 46.98,
+          "points_avg": 85.78,
           "max": 100,
-          "pass_rate": 0.4698,
+          "pass_rate": 0.8578,
           "items_n": 4
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 90.9,
+          "points_avg": 87.29,
           "max": 100,
-          "pass_rate": 0.9073,
-          "items_n": 7
+          "pass_rate": 0.8696,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -77,10 +77,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 88.33,
+          "points_avg": 94.31,
           "max": 100,
-          "pass_rate": 0.8823,
-          "items_n": 7
+          "pass_rate": 0.9356,
+          "items_n": 6
         }
       },
       "items": {
@@ -123,7 +123,7 @@
         "a11y_image_alt": {
           "label": "#9 Image Alt 누락 0",
           "category": "accessibility",
-          "pass_rate": 0.1305,
+          "pass_rate": 0.9928,
           "applicable_n": 835
         },
         "a11y_semantic": {
@@ -141,7 +141,7 @@
         "a11y_aria_labels": {
           "label": "#12 ARIA 누락 < 10%",
           "category": "accessibility",
-          "pass_rate": 0.1677,
+          "pass_rate": 0.8575,
           "applicable_n": 835
         },
         "seo_title": {
@@ -266,7 +266,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.606,
           "applicable_n": 835
         },
@@ -438,7 +438,7 @@
         }
       },
       "excluded_count": 435,
-      "total_avg": 85.8,
+      "total_avg": 85.79,
       "max": 100,
       "grade_dist": {
         "Good": 736,
@@ -454,17 +454,17 @@
         },
         "accessibility": {
           "label": "웹접근성",
-          "points_avg": 94.3,
+          "points_avg": 94.27,
           "max": 100,
-          "pass_rate": 0.943,
+          "pass_rate": 0.9427,
           "items_n": 4
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 93.27,
+          "points_avg": 89.9,
           "max": 100,
-          "pass_rate": 0.9328,
-          "items_n": 7
+          "pass_rate": 0.9007,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -482,10 +482,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 93.69,
+          "points_avg": 98.6,
           "max": 100,
-          "pass_rate": 0.9328,
-          "items_n": 7
+          "pass_rate": 0.9835,
+          "items_n": 6
         }
       },
       "items": {
@@ -546,7 +546,7 @@
         "a11y_aria_labels": {
           "label": "#12 ARIA 누락 < 10%",
           "category": "accessibility",
-          "pass_rate": 1.0,
+          "pass_rate": 0.999,
           "applicable_n": 965
         },
         "seo_title": {
@@ -677,7 +677,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.6291,
           "applicable_n": 798
         },
@@ -846,10 +846,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 95.36,
+          "points_avg": 90.29,
           "max": 100,
-          "pass_rate": 0.9534,
-          "items_n": 7
+          "pass_rate": 0.9002,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -867,10 +867,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 90.86,
+          "points_avg": 98.37,
           "max": 100,
-          "pass_rate": 0.9073,
-          "items_n": 7
+          "pass_rate": 0.9813,
+          "items_n": 6
         }
       },
       "items": {
@@ -1062,7 +1062,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.4986,
           "applicable_n": 706
         },
@@ -1206,10 +1206,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 95.83,
+          "points_avg": 92.05,
           "max": 100,
-          "pass_rate": 0.9583,
-          "items_n": 7
+          "pass_rate": 0.9203,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -1227,10 +1227,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 94.19,
+          "points_avg": 99.82,
           "max": 100,
-          "pass_rate": 0.9433,
-          "items_n": 7
+          "pass_rate": 0.998,
+          "items_n": 6
         }
       },
       "items": {
@@ -1422,7 +1422,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.6279,
           "applicable_n": 594
         },
@@ -1580,10 +1580,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 95.95,
+          "points_avg": 88.73,
           "max": 100,
-          "pass_rate": 0.9596,
-          "items_n": 7
+          "pass_rate": 0.8859,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -1601,10 +1601,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 88.84,
+          "points_avg": 98.92,
           "max": 100,
-          "pass_rate": 0.8874,
-          "items_n": 7
+          "pass_rate": 0.9877,
+          "items_n": 6
         }
       },
       "items": {
@@ -1796,7 +1796,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.3338,
           "applicable_n": 719
         },
@@ -1973,7 +1973,7 @@
         }
       },
       "excluded_count": 160,
-      "total_avg": 85.64,
+      "total_avg": 85.63,
       "max": 100,
       "grade_dist": {
         "Good": 713,
@@ -1982,9 +1982,9 @@
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 99.9,
+          "points_avg": 99.86,
           "max": 100,
-          "pass_rate": 0.999,
+          "pass_rate": 0.9987,
           "items_n": 6
         },
         "accessibility": {
@@ -1996,10 +1996,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 95.69,
+          "points_avg": 90.42,
           "max": 100,
-          "pass_rate": 0.9572,
-          "items_n": 7
+          "pass_rate": 0.9028,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -2017,17 +2017,17 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 92.49,
+          "points_avg": 100.0,
           "max": 100,
-          "pass_rate": 0.9212,
-          "items_n": 7
+          "pass_rate": 1.0,
+          "items_n": 6
         }
       },
       "items": {
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 0.9943,
+          "pass_rate": 0.992,
           "applicable_n": 874
         },
         "perf_compression": {
@@ -2206,7 +2206,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.4701,
           "applicable_n": 768
         },
@@ -2260,27 +2260,27 @@
         }
       },
       "agentic": {
-        "measured_n": 422,
-        "score_avg": 0.6461,
+        "measured_n": 539,
+        "score_avg": 0.6333,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.3673,
-            "measured_n": 422
+            "pass_rate": 0.3692,
+            "measured_n": 539
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.128,
-            "measured_n": 422
+            "pass_rate": 0.1002,
+            "measured_n": 539
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 400
+            "measured_n": 517
           }
         }
       },
       "psi_coverage": {
-        "measured": 418,
-        "estimated": 456,
-        "rate": 0.4783
+        "measured": 535,
+        "estimated": 339,
+        "rate": 0.6121
       },
       "date": "2026-12-05",
       "run_file": "au_2026-12-05_run_22aa70750761.json",
@@ -2360,19 +2360,19 @@
         }
       },
       "excluded_count": 204,
-      "total_avg": 87.14,
+      "total_avg": 87.11,
       "max": 100,
       "grade_dist": {
-        "Need Improvement": 147,
-        "Good": 720,
+        "Need Improvement": 148,
+        "Good": 719,
         "Poor": 1
       },
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 99.78,
+          "points_avg": 99.63,
           "max": 100,
-          "pass_rate": 0.9979,
+          "pass_rate": 0.9964,
           "items_n": 6
         },
         "accessibility": {
@@ -2384,10 +2384,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 96.41,
+          "points_avg": 89.0,
           "max": 100,
-          "pass_rate": 0.964,
-          "items_n": 7
+          "pass_rate": 0.887,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -2405,17 +2405,17 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 89.68,
+          "points_avg": 100.0,
           "max": 100,
-          "pass_rate": 0.8928,
-          "items_n": 7
+          "pass_rate": 1.0,
+          "items_n": 6
         }
       },
       "items": {
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 0.9885,
+          "pass_rate": 0.9793,
           "applicable_n": 868
         },
         "perf_compression": {
@@ -2594,7 +2594,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.2872,
           "applicable_n": 780
         },
@@ -2648,27 +2648,27 @@
         }
       },
       "agentic": {
-        "measured_n": 154,
-        "score_avg": 0.5949,
+        "measured_n": 464,
+        "score_avg": 0.5896,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.4545,
-            "measured_n": 154
+            "pass_rate": 0.472,
+            "measured_n": 464
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.0584,
-            "measured_n": 154
+            "pass_rate": 0.028,
+            "measured_n": 464
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 152
+            "measured_n": 462
           }
         }
       },
       "psi_coverage": {
-        "measured": 154,
-        "estimated": 714,
-        "rate": 0.1774
+        "measured": 464,
+        "estimated": 404,
+        "rate": 0.5346
       },
       "date": "2026-12-05",
       "run_file": "br_2026-12-05_run_e881aa555f45.json",
@@ -2775,17 +2775,17 @@
         },
         "accessibility": {
           "label": "웹접근성",
-          "points_avg": 97.54,
+          "points_avg": 97.51,
           "max": 100,
-          "pass_rate": 0.9754,
+          "pass_rate": 0.9751,
           "items_n": 4
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 94.79,
+          "points_avg": 88.96,
           "max": 100,
-          "pass_rate": 0.9482,
-          "items_n": 7
+          "pass_rate": 0.8881,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -2803,10 +2803,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 91.84,
+          "points_avg": 100.0,
           "max": 100,
-          "pass_rate": 0.9142,
-          "items_n": 7
+          "pass_rate": 1.0,
+          "items_n": 6
         }
       },
       "items": {
@@ -2867,7 +2867,7 @@
         "a11y_aria_labels": {
           "label": "#12 ARIA 누락 < 10%",
           "category": "accessibility",
-          "pass_rate": 1.0,
+          "pass_rate": 0.9987,
           "applicable_n": 792
         },
         "seo_title": {
@@ -2998,7 +2998,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.4023,
           "applicable_n": 686
         },
@@ -3158,10 +3158,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 97.1,
+          "points_avg": 90.96,
           "max": 100,
-          "pass_rate": 0.9712,
-          "items_n": 7
+          "pass_rate": 0.9074,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -3179,10 +3179,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 91.21,
+          "points_avg": 100.0,
           "max": 100,
-          "pass_rate": 0.9098,
-          "items_n": 7
+          "pass_rate": 1.0,
+          "items_n": 6
         }
       },
       "items": {
@@ -3374,7 +3374,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.4096,
           "applicable_n": 791
         },
@@ -3553,10 +3553,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 97.16,
+          "points_avg": 91.07,
           "max": 100,
-          "pass_rate": 0.9715,
-          "items_n": 7
+          "pass_rate": 0.9089,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -3574,10 +3574,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 91.59,
+          "points_avg": 100.0,
           "max": 100,
-          "pass_rate": 0.9156,
-          "items_n": 7
+          "pass_rate": 1.0,
+          "items_n": 6
         }
       },
       "items": {
@@ -3769,7 +3769,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.4387,
           "applicable_n": 702
         },
@@ -3893,10 +3893,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 80.97,
+          "points_avg": 80.9,
           "max": 100,
-          "pass_rate": 0.8079,
-          "items_n": 7
+          "pass_rate": 0.8063,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -3914,10 +3914,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 94.1,
+          "points_avg": 96.32,
           "max": 100,
-          "pass_rate": 0.9415,
-          "items_n": 7
+          "pass_rate": 0.9707,
+          "items_n": 6
         }
       },
       "items": {
@@ -4103,7 +4103,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.7953,
           "applicable_n": 679
         },
@@ -4213,10 +4213,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 82.08,
+          "points_avg": 82.56,
           "max": 100,
-          "pass_rate": 0.8188,
-          "items_n": 7
+          "pass_rate": 0.8224,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -4234,10 +4234,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 95.29,
+          "points_avg": 96.82,
           "max": 100,
-          "pass_rate": 0.9542,
-          "items_n": 7
+          "pass_rate": 0.9751,
+          "items_n": 6
         }
       },
       "items": {
@@ -4423,7 +4423,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.8475,
           "applicable_n": 787
         },
@@ -4527,10 +4527,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 74.09,
+          "points_avg": 66.12,
           "max": 100,
-          "pass_rate": 0.7431,
-          "items_n": 7
+          "pass_rate": 0.6641,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -4548,10 +4548,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 82.22,
+          "points_avg": 100.0,
           "max": 100,
-          "pass_rate": 0.8222,
-          "items_n": 7
+          "pass_rate": 1.0,
+          "items_n": 6
         }
       },
       "items": {
@@ -4707,7 +4707,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.1111,
           "applicable_n": 99
         },
@@ -4889,10 +4889,10 @@
         },
         "seo": {
           "label": "Basic SEO",
-          "points_avg": 98.15,
+          "points_avg": 96.91,
           "max": 100,
-          "pass_rate": 0.9812,
-          "items_n": 7
+          "pass_rate": 0.9681,
+          "items_n": 8
         },
         "schema_markup": {
           "label": "스키마마크업",
@@ -4910,10 +4910,10 @@
         },
         "ai_crawlability": {
           "label": "AI Crawlability",
-          "points_avg": 97.35,
+          "points_avg": 99.15,
           "max": 100,
-          "pass_rate": 0.9677,
-          "items_n": 7
+          "pass_rate": 0.9895,
+          "items_n": 6
         }
       },
       "items": {
@@ -5105,7 +5105,7 @@
         },
         "ai_image_filename": {
           "label": "#40 Image File Name 브랜드 포함",
-          "category": "ai_crawlability",
+          "category": "seo",
           "pass_rate": 0.876,
           "applicable_n": 363
         },
@@ -5174,7 +5174,7 @@
       },
       "seo": {
         "label": "Basic SEO",
-        "items_n": 7
+        "items_n": 8
       },
       "schema_markup": {
         "label": "스키마마크업",
@@ -5186,7 +5186,7 @@
       },
       "ai_crawlability": {
         "label": "AI Crawlability",
-        "items_n": 7
+        "items_n": 6
       }
     },
     "scored_items": 39
@@ -5207,7 +5207,7 @@
       "home": 4,
       "promotion": 177
     },
-    "total_avg_weighted": 84.85,
+    "total_avg_weighted": 85.24,
     "missing": []
   }
 }
