@@ -16,13 +16,13 @@
   "countries": [
     {
       "code": "us",
-      "active": 2216,
-      "new": 0,
-      "csv": 39814,
+      "active": 2162,
+      "new": 64,
+      "csv": 39884,
       "by_cat": {
         "Appliances": {
-          "active": 1354,
-          "new": 0
+          "active": 1253,
+          "new": 11
         },
         "Refrigerator Accessories": {
           "active": 2,
@@ -30,7 +30,7 @@
         },
         "TV & Home Theater": {
           "active": 357,
-          "new": 0
+          "new": 5
         },
         "Collections": {
           "active": 16,
@@ -45,20 +45,24 @@
           "new": 0
         },
         "Computing": {
-          "active": 380,
+          "active": 424,
+          "new": 43
+        },
+        "UltraGear™ Gaming Monitors": {
+          "active": 2,
           "new": 0
         },
         "Smart Monitors with webOS": {
           "active": 1,
           "new": 0
         },
-        "UltraGear™ Gaming Monitors": {
-          "active": 2,
-          "new": 0
-        },
         "UltraWide® Widescreen Monitors": {
           "active": 1,
           "new": 0
+        },
+        "Home Appliances": {
+          "active": 1,
+          "new": 1
         },
         "Microwave Installation Kit": {
           "active": 1,
@@ -72,19 +76,15 @@
           "active": 1,
           "new": 0
         },
-        "Induction": {
-          "active": 1,
-          "new": 0
-        },
         "Wall Ovens": {
           "active": 1,
           "new": 0
         },
-        "LG gram Laptops": {
+        "Keyboard-Mouse Bundles": {
           "active": 1,
           "new": 0
         },
-        "Keyboard-Mouse Bundles": {
+        "LG gram Laptops": {
           "active": 1,
           "new": 0
         },
@@ -93,8 +93,8 @@
           "new": 0
         },
         "Audio": {
-          "active": 58,
-          "new": 0
+          "active": 61,
+          "new": 4
         },
         "Small Business": {
           "active": 35,
@@ -104,36 +104,36 @@
     },
     {
       "code": "uk",
-      "active": 1426,
-      "new": 0,
-      "csv": 26408,
+      "active": 1553,
+      "new": 41,
+      "csv": 26476,
       "by_cat": {
         "TV/Audio/Video": {
-          "active": 346,
-          "new": 0
+          "active": 380,
+          "new": 5
         },
         "Appliances;Accessories": {
-          "active": 76,
-          "new": 0
+          "active": 86,
+          "new": 9
         },
         "Computing": {
-          "active": 202,
-          "new": 0
+          "active": 215,
+          "new": 3
         },
         "Appliances": {
-          "active": 177,
-          "new": 0
-        },
-        "Accessories": {
-          "active": 77,
-          "new": 0
+          "active": 188,
+          "new": 2
         },
         "TV/Audio/Video;Accessories": {
-          "active": 28,
-          "new": 0
+          "active": 35,
+          "new": 6
+        },
+        "Accessories": {
+          "active": 104,
+          "new": 11
         },
         "HVAC": {
-          "active": 177,
+          "active": 176,
           "new": 0
         },
         "Information Display": {
@@ -144,68 +144,72 @@
           "active": 1,
           "new": 0
         },
-        "Air Solution": {
-          "active": 37,
-          "new": 0
-        },
-        "Commercial Display": {
-          "active": 61,
-          "new": 0
-        },
         "Air Solution;Accessories": {
           "active": 1,
+          "new": 0
+        },
+        "Air Solution": {
+          "active": 33,
+          "new": 5
+        },
+        "Commercial Display": {
+          "active": 59,
           "new": 0
         },
         "Monitors & PCs": {
           "active": 45,
           "new": 0
         },
-        "Mobile & Tablets": {
-          "active": 1,
+        "Projectors": {
+          "active": 8,
+          "new": 0
+        },
+        "Heating": {
+          "active": 25,
           "new": 0
         }
       }
     },
     {
       "code": "de",
-      "active": 1577,
-      "new": 1,
-      "csv": 28829,
+      "active": 1640,
+      "new": 22,
+      "csv": 28869,
       "by_cat": {
         "Home Entertainment": {
-          "active": 464,
-          "new": 1
+          "active": 474,
+          "new": 5
         },
         "Appliances": {
-          "active": 248,
-          "new": 0
+          "active": 263,
+          "new": 5
         },
         "HLK": {
-          "active": 244,
-          "new": 0
-        },
-        "Home Entertainment;Accessories": {
-          "active": 1,
-          "new": 0
+          "active": 256,
+          "new": 2
         },
         "Computing": {
-          "active": 85,
+          "active": 72,
+          "new": 9
+        },
+        "Home Entertainment;Accessories": {
+          "active": 17,
           "new": 0
         },
         "Appliances;Accessories": {
-          "active": 4,
+          "active": 20,
           "new": 0
         },
         "Monitor": {
-          "active": 190,
+          "active": 191,
+          "new": 0
+        },
+        "Home Entertainment;Computing": {
+          "active": 2,
           "new": 0
         },
         "Information Display": {
-          "active": 238,
-          "new": 0
-        },
-        "Air Conditioners": {
-          "active": 48,
+          "active": 241,
           "new": 0
         },
         "Projectors": {
@@ -213,83 +217,99 @@
           "new": 0
         },
         "Notebooks": {
-          "active": 33,
+          "active": 36,
+          "new": 0
+        },
+        "Air Conditioners": {
+          "active": 21,
+          "new": 0
+        },
+        "HVAC": {
+          "active": 15,
+          "new": 0
+        },
+        "Accessories": {
+          "active": 7,
+          "new": 1
+        },
+        "Computing;Accessories": {
+          "active": 3,
           "new": 0
         }
       }
     },
     {
       "code": "es",
-      "active": 2168,
-      "new": 6,
-      "csv": 28027,
+      "active": 2105,
+      "new": 159,
+      "csv": 28240,
       "by_cat": {
-        "TV/Audio": {
-          "active": 387,
-          "new": 1
-        },
         "Outlet": {
-          "active": 526,
-          "new": 2
+          "active": 536,
+          "new": 13
         },
         "Outlet;Home Appliances": {
           "active": 5,
           "new": 0
         },
-        "Home Appliances": {
-          "active": 453,
-          "new": 0
+        "TV/Audio": {
+          "active": 362,
+          "new": 70
         },
-        "climatizacion": {
-          "active": 263,
-          "new": 2
+        "Home Appliances": {
+          "active": 497,
+          "new": 47
         },
         "Appliances": {
           "active": 2,
           "new": 0
         },
         "Computing": {
-          "active": 198,
-          "new": 1
+          "active": 183,
+          "new": 9
         },
         "TV/Audio;Outlet": {
-          "active": 3,
-          "new": 0
-        },
-        "TV/Audio;Computing": {
-          "active": 6,
+          "active": 1,
           "new": 0
         },
         "Air conditioning": {
-          "active": 57,
-          "new": 0
+          "active": 61,
+          "new": 2
         },
         "Accesorios": {
-          "active": 57,
-          "new": 0
+          "active": 68,
+          "new": 9
         },
         "Home Appliances;Accesorios": {
-          "active": 54,
-          "new": 0
+          "active": 65,
+          "new": 8
         },
-        "Computing;Accesorios": {
-          "active": 2,
-          "new": 0
-        },
-        "informatica": {
-          "active": 121,
+        "TV/Audio;Computing": {
+          "active": 3,
           "new": 0
         },
         "TV/Audio;Accesorios": {
           "active": 17,
           "new": 0
         },
+        "Computing;Accesorios": {
+          "active": 3,
+          "new": 0
+        },
         "TV/Audio/Video": {
           "active": 2,
           "new": 0
         },
+        "informatica": {
+          "active": 117,
+          "new": 1
+        },
         "Display profesional": {
-          "active": 14,
+          "active": 5,
+          "new": 0
+        },
+        "climatizacion": {
+          "active": 177,
           "new": 0
         },
         "Empresas": {
@@ -300,52 +320,44 @@
     },
     {
       "code": "ca",
-      "active": 1175,
-      "new": 0,
-      "csv": 16868,
+      "active": 1184,
+      "new": 59,
+      "csv": 16952,
       "by_cat": {
         "Appliances;Accessories": {
-          "active": 274,
-          "new": 0
+          "active": 301,
+          "new": 31
         },
         "Appliances": {
-          "active": 304,
-          "new": 0
+          "active": 298,
+          "new": 8
         },
         "Shop;Appliances": {
           "active": 1,
           "new": 0
         },
         "Air Solutions": {
-          "active": 58,
+          "active": 53,
           "new": 0
         },
         "Computing": {
-          "active": 73,
-          "new": 0
+          "active": 65,
+          "new": 1
         },
         "TV/Audio/Video": {
-          "active": 157,
-          "new": 0
-        },
-        "TV/Audio/Video;Shop": {
-          "active": 1,
-          "new": 0
-        },
-        "IT Products": {
-          "active": 183,
+          "active": 126,
           "new": 0
         },
         "Accessories": {
-          "active": 27,
+          "active": 48,
+          "new": 15
+        },
+        "IT Products": {
+          "active": 181,
           "new": 0
         },
         "TV/Audio/Video;Accessories": {
           "active": 18,
-          "new": 0
-        },
-        "Commercial Displays": {
-          "active": 60,
           "new": 0
         },
         "Air Solutions;Accessories": {
@@ -353,152 +365,176 @@
           "new": 0
         },
         "Computing;Accessories": {
-          "active": 5,
+          "active": 6,
+          "new": 1
+        },
+        "Commercial Display": {
+          "active": 9,
+          "new": 3
+        },
+        "Commercial Displays": {
+          "active": 59,
           "new": 0
         },
         "HVAC": {
           "active": 8,
           "new": 0
         },
-        "Commercial Display": {
-          "active": 2,
+        "Monitors & PCs": {
+          "active": 7,
           "new": 0
         }
       }
     },
     {
       "code": "au",
-      "active": 950,
-      "new": 3,
-      "csv": 15876,
+      "active": 1009,
+      "new": 27,
+      "csv": 15972,
       "by_cat": {
         "TV/Audio/Video": {
           "active": 121,
           "new": 0
         },
+        "Appliance;Accessories": {
+          "active": 124,
+          "new": 0
+        },
         "Computing": {
-          "active": 148,
-          "new": 1
+          "active": 155,
+          "new": 6
         },
         "Accessories": {
-          "active": 133,
-          "new": 0
-        },
-        "Appliance;Accessories": {
-          "active": 37,
-          "new": 0
+          "active": 80,
+          "new": 8
         },
         "Appliance": {
-          "active": 234,
-          "new": 0
+          "active": 236,
+          "new": 4
         },
         "Air Solutions": {
-          "active": 46,
-          "new": 2
+          "active": 45,
+          "new": 0
         },
         "TV/Audio/Video;Accessories": {
-          "active": 15,
+          "active": 24,
           "new": 0
         },
         "Information Display": {
-          "active": 204,
-          "new": 0
+          "active": 210,
+          "new": 8
+        },
+        "Computing;Accessories": {
+          "active": 2,
+          "new": 1
         },
         "Air Solutions;Accessories": {
           "active": 1,
           "new": 0
         },
         "Air-Solution": {
-          "active": 5,
+          "active": 4,
           "new": 0
         },
         "IT Products": {
-          "active": 6,
+          "active": 7,
           "new": 0
         }
       }
     },
     {
       "code": "br",
-      "active": 3360,
-      "new": 3,
-      "csv": 20724,
+      "active": 3477,
+      "new": 2003,
+      "csv": 22753,
       "by_cat": {
-        "Peças e Acessórios;Air conditioning": {
-          "active": 576,
-          "new": 0
-        },
-        "Peças e Acessórios": {
-          "active": 515,
-          "new": 0
-        },
         "Peças e Acessórios;Air conditioning;Accessories": {
-          "active": 59,
-          "new": 0
+          "active": 523,
+          "new": 430
+        },
+        "Peças e Acessórios;Air conditioning": {
+          "active": 99,
+          "new": 14
         },
         "Peças e Acessórios;Accessories": {
-          "active": 53,
-          "new": 0
+          "active": 34,
+          "new": 31
+        },
+        "Peças e Acessórios": {
+          "active": 65,
+          "new": 21
+        },
+        "Appliances;Accessories": {
+          "active": 382,
+          "new": 195
+        },
+        "Peças e Acessórios;Appliances": {
+          "active": 71,
+          "new": 70
+        },
+        "Appliances": {
+          "active": 237,
+          "new": 11
+        },
+        "Peças e Acessórios;Appliances;Accessories": {
+          "active": 125,
+          "new": 113
+        },
+        "TV/Audio/Video;Peças e Acessórios;Accessories": {
+          "active": 432,
+          "new": 402
+        },
+        "TV/Audio/Video;Accessories": {
+          "active": 417,
+          "new": 412
+        },
+        "Accessories": {
+          "active": 20,
+          "new": 18
+        },
+        "Air conditioning;Accessories": {
+          "active": 125,
+          "new": 118
         },
         "TV/Audio/Video;Peças e Acessórios": {
-          "active": 498,
+          "active": 33,
+          "new": 31
+        },
+        "TV/Audio/Video": {
+          "active": 132,
+          "new": 5
+        },
+        "Air conditioning": {
+          "active": 206,
+          "new": 7
+        },
+        "Computing": {
+          "active": 94,
+          "new": 4
+        },
+        "Mobile & Tablets": {
+          "active": 43,
+          "new": 0
+        },
+        "Computing;Accessories": {
+          "active": 105,
+          "new": 91
+        },
+        "Peças e Acessórios;Computing;Accessories": {
+          "active": 28,
+          "new": 27
+        },
+        "TV/Audio/Video;Peças e Acessórios;Computing;Accessories": {
+          "active": 1,
+          "new": 1
+        },
+        "Paineis Profissionais": {
+          "active": 148,
           "new": 0
         },
         "Peças e Acessórios;Computing": {
-          "active": 63,
-          "new": 0
-        },
-        "Peças e Acessórios;Appliances": {
-          "active": 391,
-          "new": 0
-        },
-        "Peças e Acessórios;Appliances;Accessories": {
-          "active": 55,
-          "new": 0
-        },
-        "Appliances": {
-          "active": 144,
-          "new": 0
-        },
-        "Appliances;Accessories": {
-          "active": 1,
-          "new": 0
-        },
-        "TV/Audio/Video": {
-          "active": 169,
-          "new": 0
-        },
-        "TV/Audio/Video;Peças e Acessórios;Accessories": {
-          "active": 138,
-          "new": 0
-        },
-        "Air conditioning": {
-          "active": 153,
-          "new": 0
-        },
-        "TV/Audio/Video;Accessories": {
-          "active": 6,
-          "new": 0
-        },
-        "Computing": {
-          "active": 124,
-          "new": 0
-        },
-        "Mobile & Tablets": {
-          "active": 47,
-          "new": 0
-        },
-        "Peças e Acessórios;Computing;Accessories": {
-          "active": 31,
-          "new": 0
-        },
-        "Accessories": {
-          "active": 17,
-          "new": 0
-        },
-        "Paineis Profissionais": {
-          "active": 149,
-          "new": 0
+          "active": 2,
+          "new": 2
         },
         "HVAC / AR CONDICIONADO": {
           "active": 95,
@@ -513,11 +549,11 @@
           "new": 0
         },
         "Information Display": {
-          "active": 35,
-          "new": 3
+          "active": 20,
+          "new": 0
         },
         "Information Display;Computing": {
-          "active": 3,
+          "active": 2,
           "new": 0
         },
         "Monitores": {
@@ -536,24 +572,24 @@
     },
     {
       "code": "mx",
-      "active": 1373,
-      "new": 0,
-      "csv": 16592,
+      "active": 1263,
+      "new": 32,
+      "csv": 16670,
       "by_cat": {
         "Air Conditioning": {
-          "active": 100,
-          "new": 0
+          "active": 128,
+          "new": 3
         },
         "Home Appliances": {
-          "active": 272,
-          "new": 0
+          "active": 269,
+          "new": 16
         },
         "Home Appliances;ACCESSORIES": {
           "active": 4,
           "new": 0
         },
         "TV/Audio/Video": {
-          "active": 205,
+          "active": 191,
           "new": 0
         },
         "TV/Audio/Video;Home Appliances": {
@@ -561,46 +597,42 @@
           "new": 0
         },
         "ACCESSORIES": {
-          "active": 406,
-          "new": 0
+          "active": 418,
+          "new": 12
         },
-        "TV/Audio/Video;Computing": {
-          "active": 1,
+        "Computing": {
+          "active": 32,
           "new": 0
         },
         "TV/Audio/Video;Air Conditioning": {
           "active": 2,
           "new": 0
         },
-        "Computing": {
-          "active": 34,
+        "TV/Audio/Video;Computing": {
+          "active": 1,
           "new": 0
         },
         "HVAC": {
           "active": 71,
           "new": 0
         },
-        "Sistemas de Aire Acondicionado": {
-          "active": 26,
-          "new": 0
-        },
-        "Information Display": {
-          "active": 86,
-          "new": 0
-        },
         "Commercial Display": {
-          "active": 53,
-          "new": 0
+          "active": 54,
+          "new": 1
         },
         "Warranty & Service": {
           "active": 14,
           "new": 0
         },
-        "Monitors & PCs": {
-          "active": 29,
+        "Information Display": {
+          "active": 14,
           "new": 0
         },
-        "Productos IT": {
+        "Home Appliances;Computing": {
+          "active": 1,
+          "new": 0
+        },
+        "Monitors & PCs": {
           "active": 29,
           "new": 0
         },
@@ -608,36 +640,36 @@
           "active": 11,
           "new": 0
         },
-        "Lavanderia Comercial": {
-          "active": 11,
+        "Productos IT": {
+          "active": 5,
           "new": 0
         }
       }
     },
     {
       "code": "in",
-      "active": 1994,
-      "new": 56,
-      "csv": 26178,
+      "active": 1875,
+      "new": 33,
+      "csv": 26266,
       "by_cat": {
         "Air Solutions": {
-          "active": 392,
-          "new": 1
+          "active": 332,
+          "new": 2
         },
         "Home Appliances;Air Solutions": {
           "active": 1,
           "new": 0
         },
         "Home Appliances": {
-          "active": 651,
-          "new": 55
+          "active": 615,
+          "new": 25
         },
         "TV/Audio/Video": {
           "active": 202,
           "new": 0
         },
         "Computing": {
-          "active": 200,
+          "active": 193,
           "new": 0
         },
         "TV/Audio/Video;Accessories": {
@@ -645,20 +677,20 @@
           "new": 0
         },
         "Accessories": {
-          "active": 15,
-          "new": 0
+          "active": 16,
+          "new": 2
         },
         "Information Display ": {
-          "active": 150,
-          "new": 0
+          "active": 151,
+          "new": 1
         },
         "Computing Device": {
           "active": 141,
           "new": 0
         },
         "Home Appliances;Accessories": {
-          "active": 136,
-          "new": 0
+          "active": 125,
+          "new": 3
         },
         "HVAC": {
           "active": 27,
@@ -672,10 +704,6 @@
           "active": 8,
           "new": 0
         },
-        "Warranty & Service": {
-          "active": 7,
-          "new": 0
-        },
         "air-conditioning": {
           "active": 1,
           "new": 0
@@ -684,29 +712,29 @@
     },
     {
       "code": "vn",
-      "active": 1147,
-      "new": 1,
-      "csv": 12984,
+      "active": 950,
+      "new": 11,
+      "csv": 13002,
       "by_cat": {
         "TV/Audio/Video": {
           "active": 269,
-          "new": 0
+          "new": 3
         },
         "Appliance": {
-          "active": 251,
-          "new": 0
+          "active": 255,
+          "new": 4
         },
         "Computing": {
-          "active": 122,
+          "active": 123,
           "new": 0
         },
         "Air Solutions": {
-          "active": 73,
+          "active": 71,
           "new": 0
         },
         "Accessories": {
           "active": 194,
-          "new": 1
+          "new": 4
         },
         "Warranty & Service": {
           "active": 36,
@@ -719,73 +747,61 @@
         "TV/Audio/Video;Computing": {
           "active": 1,
           "new": 0
-        },
-        "Information Display": {
-          "active": 55,
-          "new": 0
-        },
-        "Giải pháp điều hòa không khí": {
-          "active": 128,
-          "new": 0
-        },
-        "IT products": {
-          "active": 17,
-          "new": 0
         }
       }
     },
     {
       "code": "be",
-      "active": 637,
-      "new": 0,
-      "csv": 15036,
+      "active": 678,
+      "new": 43,
+      "csv": 15105,
       "by_cat": {
         "TV/Audio": {
-          "active": 256,
-          "new": 0
+          "active": 278,
+          "new": 19
         },
         "Appliances": {
-          "active": 120,
-          "new": 0
+          "active": 122,
+          "new": 2
         },
         "COMPUTER PRODUCTEN": {
           "active": 78,
           "new": 0
         },
         "Computing": {
-          "active": 72,
-          "new": 0
+          "active": 87,
+          "new": 19
         },
         "Air Solutions": {
-          "active": 111,
-          "new": 0
+          "active": 113,
+          "new": 3
         }
       }
     },
     {
       "code": "nl",
-      "active": 789,
-      "new": 1,
-      "csv": 16404,
+      "active": 809,
+      "new": 20,
+      "csv": 16432,
       "by_cat": {
         "TV/Audio": {
-          "active": 291,
-          "new": 0
+          "active": 300,
+          "new": 7
         },
         "Appliances": {
-          "active": 126,
+          "active": 127,
           "new": 1
         },
         "Air Solutions": {
-          "active": 174,
-          "new": 0
+          "active": 176,
+          "new": 3
+        },
+        "Computing": {
+          "active": 99,
+          "new": 9
         },
         "COMPUTER PRODUCTEN": {
           "active": 101,
-          "new": 0
-        },
-        "Computing": {
-          "active": 91,
           "new": 0
         },
         "TV/Audio;Computing": {
