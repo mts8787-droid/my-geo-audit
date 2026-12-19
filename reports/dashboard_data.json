@@ -1557,7 +1557,7 @@
         }
       },
       "excluded_count": 157,
-      "total_avg": 87.51,
+      "total_avg": 87.43,
       "max": 100,
       "grade_dist": {
         "Good": 622,
@@ -1566,9 +1566,9 @@
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 100.0,
+          "points_avg": 99.51,
           "max": 100,
-          "pass_rate": 1.0,
+          "pass_rate": 0.9952,
           "items_n": 6
         },
         "accessibility": {
@@ -1611,7 +1611,7 @@
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 1.0,
+          "pass_rate": 0.9714,
           "applicable_n": 770
         },
         "perf_compression": {
@@ -1844,27 +1844,27 @@
         }
       },
       "agentic": {
-        "measured_n": 51,
-        "score_avg": 0.6892,
+        "measured_n": 509,
+        "score_avg": 0.5713,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.451,
-            "measured_n": 51
+            "pass_rate": 0.4028,
+            "measured_n": 509
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.098,
-            "measured_n": 51
+            "pass_rate": 0.0118,
+            "measured_n": 509
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 50
+            "measured_n": 508
           }
         }
       },
       "psi_coverage": {
-        "measured": 51,
-        "estimated": 719,
-        "rate": 0.0662
+        "measured": 509,
+        "estimated": 261,
+        "rate": 0.661
       },
       "date": "2026-12-05",
       "run_file": "ca_2026-12-05_run_b2e8a5e792d3.json",
@@ -1982,9 +1982,9 @@
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 99.86,
+          "points_avg": 99.84,
           "max": 100,
-          "pass_rate": 0.9987,
+          "pass_rate": 0.9985,
           "items_n": 6
         },
         "accessibility": {
@@ -2027,7 +2027,7 @@
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 0.992,
+          "pass_rate": 0.9908,
           "applicable_n": 874
         },
         "perf_compression": {
@@ -2260,27 +2260,27 @@
         }
       },
       "agentic": {
-        "measured_n": 539,
-        "score_avg": 0.6333,
+        "measured_n": 542,
+        "score_avg": 0.6344,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.3692,
-            "measured_n": 539
+            "pass_rate": 0.3708,
+            "measured_n": 542
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.1002,
-            "measured_n": 539
+            "pass_rate": 0.1015,
+            "measured_n": 542
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 517
+            "measured_n": 520
           }
         }
       },
       "psi_coverage": {
-        "measured": 535,
-        "estimated": 339,
-        "rate": 0.6121
+        "measured": 538,
+        "estimated": 336,
+        "rate": 0.6156
       },
       "date": "2026-12-05",
       "run_file": "au_2026-12-05_run_22aa70750761.json",
@@ -2360,7 +2360,7 @@
         }
       },
       "excluded_count": 204,
-      "total_avg": 87.11,
+      "total_avg": 87.09,
       "max": 100,
       "grade_dist": {
         "Need Improvement": 148,
@@ -2370,9 +2370,9 @@
       "breakdown": {
         "performance": {
           "label": "사이트 성능",
-          "points_avg": 99.63,
+          "points_avg": 99.55,
           "max": 100,
-          "pass_rate": 0.9964,
+          "pass_rate": 0.9956,
           "items_n": 6
         },
         "accessibility": {
@@ -2415,7 +2415,7 @@
         "perf_ttfb": {
           "label": "#1 TTFB < 600ms (PSI Lab)",
           "category": "performance",
-          "pass_rate": 0.9793,
+          "pass_rate": 0.9747,
           "applicable_n": 868
         },
         "perf_compression": {
@@ -2648,27 +2648,27 @@
         }
       },
       "agentic": {
-        "measured_n": 464,
-        "score_avg": 0.5896,
+        "measured_n": 602,
+        "score_avg": 0.6017,
         "audits": {
           "agent-accessibility-tree": {
-            "pass_rate": 0.472,
-            "measured_n": 464
+            "pass_rate": 0.51,
+            "measured_n": 602
           },
           "cumulative-layout-shift": {
-            "pass_rate": 0.028,
-            "measured_n": 464
+            "pass_rate": 0.0216,
+            "measured_n": 602
           },
           "llms-txt": {
             "pass_rate": 1.0,
-            "measured_n": 462
+            "measured_n": 600
           }
         }
       },
       "psi_coverage": {
-        "measured": 464,
-        "estimated": 404,
-        "rate": 0.5346
+        "measured": 602,
+        "estimated": 266,
+        "rate": 0.6935
       },
       "date": "2026-12-05",
       "run_file": "br_2026-12-05_run_e881aa555f45.json",
@@ -5207,7 +5207,7 @@
       "home": 4,
       "promotion": 177
     },
-    "total_avg_weighted": 85.24,
+    "total_avg_weighted": 85.23,
     "missing": []
   }
 }
