@@ -11,6 +11,8 @@ rule_engine 의 psi_* 룰이 호출 없이 캐시만 읽어 판정한다.
                        (WebMCP audit 3종은 대상 페이지가 Origin Trial 토큰을
                         서빙해야 평가된다. 미배포면 null 로 남는다.)
 
+  - 원인 요소         : 접근성 트리 실패 요소(agentic.failures), 화면이 밀린 요소(cls_shifts)
+
 두 카테고리는 한 번의 호출로 동시 수신된다 — 호출 비용이 2배가 되지 않는다.
 
 실측 처리량(2026-08 캘리브레이션, API 키 사용):
@@ -115,6 +117,42 @@ def fetch(url: str, key: str, strategy: str, timeout: int = 300) -> dict:
         return json.loads(r.read().decode("utf-8", "replace"))
 
 
+def _node(n: dict) -> dict:
+    return {"selector": (n.get("selector") or "")[-200:], "snippet": (n.get("snippet") or "")[:300]}
+
+
+def _a11y_failures(node, limit=20) -> list:
+    """agent-accessibility-tree 의 실패 요소 — [{rule, selector, snippet}]."""
+    out = []
+
+    def walk(n):
+        if len(out) >= limit:
+            return
+        if isinstance(n, list):
+            for x in n:
+                walk(x)
+        elif isinstance(n, dict):
+            if isinstance(n.get("node"), dict) and "description" in n:
+                out.append({"rule": n["description"], **_node(n["node"])})
+            else:
+                for v in n.values():
+                    walk(v)
+
+    walk(node)
+    return out
+
+
+def _cls_shifts(audit: dict, limit=5) -> list:
+    """layout-shifts 의 밀린 요소와 원인 — [{score, selector, snippet, causes}]. 큰 순서."""
+    items = (audit.get("details") or {}).get("items") or []
+    out = []
+    for it in sorted(items, key=lambda x: -(x.get("score") or 0))[:limit]:
+        causes = {c.get("cause") for c in (it.get("subItems") or {}).get("items") or [] if c.get("cause")}
+        out.append({"score": round(it.get("score") or 0, 4), **_node(it.get("node") or {}),
+                    "causes": sorted(causes)})
+    return out
+
+
 def extract(doc: dict) -> dict:
     """PSI 응답(약 1.7MB)에서 필요한 값만 추린다."""
     lr = doc.get("lighthouseResult") or {}
@@ -142,6 +180,13 @@ def extract(doc: dict) -> dict:
     for ref in cat.get("auditRefs", []):
         ag_audits[ref["id"]] = (audits.get(ref["id"]) or {}).get("score")
     out["agentic"] = {"score": cat.get("score"), "audits": ag_audits}
+    # 개선 요청용 원인 요소 — 통과 여부만으로는 무엇을 고칠지 알 수 없다 (2026-12-21)
+    tree = audits.get("agent-accessibility-tree") or {}
+    if tree.get("score") == 0:
+        out["agentic"]["failures"] = _a11y_failures(tree.get("details"))
+    shifts = _cls_shifts(audits.get("layout-shifts") or {})
+    if shifts:
+        out["cls_shifts"] = shifts
     return out
 
 
