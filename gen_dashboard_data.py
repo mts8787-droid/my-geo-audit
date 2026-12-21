@@ -349,10 +349,26 @@ def is_excluded(r):
     return None
 
 
+# 리다이렉트 도착지가 다른 페이지 타입이면 집계에서 뺀다(2026-12-21 사용자 결정, 다음 감사부터).
+# 리다이렉트는 도착지 콘텐츠로 채점하는데, 삭제된 글을 Support 홈·PLP·홈 등으로 301 하면
+# 원래 URL 의 타입(트러블슈팅, PDP …) 기준으로 전혀 다른 페이지가 채점된다.
+# 같은 타입으로 옮긴 경우(주소 변경)는 지금처럼 도착지 페이지를 채점한다.
+REDIRECT_TYPE_RULE_FROM = "2027-01-01"
+
+
+def redirect_type_changed(r):
+    rd = r.get("redirect") or {}
+    dest = rd.get("final_url")
+    if not rd.get("count") or not dest:
+        return False
+    from page_type import detect_page_type
+    return detect_page_type(None, dest).get("id") != current_page_type(r)
+
+
 def counted_results(doc):
     """집계에 실제로 들어가는 페이지 목록과 제외 사유 집계.
 
-    is_excluded → 리다이렉트 도착지 중복 제거 → PLP 필터 URL 중복 제거 → 타입별 상한(TYPE_CAP) 순으로 거른다.
+    is_excluded → 리다이렉트 타입 변경 제외(2027-01 run 부터) → 리다이렉트 도착지 중복 제거 → PLP 필터 URL 중복 제거 → 타입별 상한(TYPE_CAP) 순으로 거른다.
     aggregate_country 가 쓰며, 비정기 재감사(run_support_ts_audit.sh)도 "리포트에 올라간
     페이지"를 이 함수로 뽑아 같은 기준을 공유한다.
     """
@@ -366,6 +382,9 @@ def counted_results(doc):
         why = is_excluded(r)
         if why:
             excluded[why] += 1
+            continue
+        if (doc.get("started_at") or "") >= REDIRECT_TYPE_RULE_FROM and redirect_type_changed(r):
+            excluded["redirect_type_change"] += 1
             continue
         # 리다이렉트는 도착지 콘텐츠로 채점된다. 구 URL 여러 개가 같은 페이지로
         # 몰리면(2026-08 US: 구 URL 3개 → /us/tvs/tv-buying-guide 1개) 같은 페이지가
